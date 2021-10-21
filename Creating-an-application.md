@@ -1,0 +1,1 @@
+This page will guide you through the process of creating an application instance with your Architected account
