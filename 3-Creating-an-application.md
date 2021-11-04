@@ -1,54 +1,46 @@
-## Create an application
+> This page will guide you through the process of creating an application instance with your Architected account. After completing this section you will have an API endpoint and credentials that will enable to integrate with the Architected services.
 
-This page will guide you through the process of creating an application instance with your Architected account
+Proceed to <a href="https://mgmt-web-au-alpha.diztribute.com/signin" target="_blank">sign in</a> so that you are on the account dashboard screen
 
-> In section we will create an application appliance that will give you an API endpoint and credentials to start coding against. The current API capabilities in this prototype deliver identity management which we will see in action in the upcoming section.
-
-[1] Navigate to <a href="https://mgmt-web-au-alpha.diztribute.com/signin" target="_blank">https://mgmt-web-au-alpha.diztribute.com/signin</a>, enter your credentials and submit the form.
-
-<img src="documentation/images/2_image001.png" width="800">
-
-[2] Enter the verification code 135791 and click ‘Verify’
-
-<img src="documentation/images/2_image003.png" width="800">
-
-You have now signed in and can view your organisation dashboard. As this is a new account there will be no usage stats / activity or applications. In the next step we will proceed to create your first application.
-
-<img src="documentation/images/2_image005.png" width="800">
+<img src="documentation/images/3_image001.png" width="800">
 
 [4] Create your first application
 
-4.1 Click on the ‘New Application’ button or the ‘Create your first application’ link to launch the create application modal
+4.1 Click on the ‘New Application’ button or the ‘Create your first application’ link to start
 
 4.2 Enter an application name and then choose the region where you would like your application to be hosted.
 
-Note your api endpoint and customer data will all be located in this region so choose based on data
-residency and latency requirements.
+_Note your API endpoint and customer data will be located in this region so choose based on data residency and latency requirements._
 
-<img src="documentation/images/2_image007.png" width="800">
+<img src="documentation/images/3_image002.png" width="800">
 
 Click ‘Next’ to review
 
-<img src="documentation/images/2_image009.png" width="800">
+<img src="documentation/images/3_image003.png" width="800">
 
-Click ‘Create’ once ready.
+Once ready click ‘Create’.
 
-_Appliance setup may take between 20-30 seconds to complete so please be patient_ 😊
+Setup may take between 20-30 seconds to complete so please be patient\_ 😊
 
 4.3 Review you application
 
 After setup is complete you will be taken to the details page where you will be provided with you application key and endpoint URL for your API requests.
 
-<img src="documentation/images/2_image011.png" width="800">
+<img src="documentation/images/3_image004.png" width="800">
 
-The Settings tab allows for customisation of the IAM experience / Token Behaviour / Email templates available in your client applications that you build against the API.
+The Settings tab allows for customisation of IAM, token and messaging settings.
 
-_Note: Not all features are currently active._
+<img src="documentation/images/3_image005.png" width="800">
 
-<img src="documentation/images/2_image013.png" width="800">
+The Access Tokens tab provides authentication credentials for client API requests
 
-The Access Tokens tab provides the credentials for your client applications to authenticate against the API
+<img src="documentation/images/3_image006.png" width="800">
 
-<img src="documentation/images/2_image015.png" width="800">
+_Note this alpha environment makes available two modes of operation for your application, dev and uat so that you can manage promoting settings and content changes. The current client environment can be changed using the select box in the top right hand side of the screen._
 
-At this stage we are ready to move on to the next step and download the sample code for your first Blazor client app
+Once you have provisioned an application in your acount you can now proceed to configure one of the sample apps to test calling your back end api from a front end client. Choose from one of the below samples to continue
+
+<a href="4-nextjs-sample-app" target="_blank">NextJS sample application</a>
+<a href="5-react-native-sample-app" target="_blank">React Native sample application</a>
+<a href="6-blazor-samplea-app" target="_blank">Blazor sample application</a>
+<a href="4-nextjs-sample-app" target="_blank">NextJS / dApp sample application</a>
