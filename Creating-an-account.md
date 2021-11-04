@@ -1,5 +1,3 @@
-## Create an account
-
 > In this section we will create an account in the architected management portal.
 
 [1] Navigate to <a href="https://alpha.architected.net" target="_blank">https://alpha.architected.net</a> and click sign up.
