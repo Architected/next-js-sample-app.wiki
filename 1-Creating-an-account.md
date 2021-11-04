@@ -33,3 +33,5 @@
 You can now proceed to login with your newly created account. You can download Authy for the login verification step or alternatively receive a verification message to your alternate email inbox
 
 <img src="https://dzappstordevmgmtauest.blob.core.windows.net/assets/documentation/1_image016.png" width="800">
+
+Proceed to the <a href="2-account-sign-in" target="_blank">Sign in steps</a>.
