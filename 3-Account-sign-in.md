@@ -24,4 +24,4 @@
 
 <img src="https://dzappstordevmgmtauest.blob.core.windows.net/assets/documentation/2_image006.png" width="800">
 
-Proceed to <a href="2-account-sign-in" target="_blank">create an application</a> that will allow for API access from your front end code.
+Proceed to <a href="4-creating-an-application" target="_blank">create an application</a> that will allow for API access from your front end code.

@@ -34,4 +34,4 @@ You can now proceed to login with your newly created account. You can download A
 
 <img src="https://dzappstordevmgmtauest.blob.core.windows.net/assets/documentation/1_image016.png" width="800">
 
-Proceed to the <a href="2-account-sign-in" target="_blank">Sign in steps</a>.
+Proceed to the <a href="3-account-sign-in">Sign in steps</a>.
